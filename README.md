@@ -2,7 +2,7 @@
 
 A one-page static website for Holdout, a home fitness challenge app in development.
 
-Live: https://moritz-rast.github.io/holdout-site/
+Live: https://holdout.at/
 
 Plain HTML, CSS and one small script, with no build step, cookies or external requests. To change something, edit the files and push to `main`; GitHub Pages publishes the new version.
 
