@@ -1525,6 +1525,65 @@ svg {
 .legal .back {
   margin-top: 40px;
 }
+.legal-doc section {
+  margin-top: 48px;
+}
+
+.legal-doc section + section {
+  padding-top: 48px;
+  border-top: 1px solid var(--line);
+}
+
+.legal-doc h2 {
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+}
+
+.legal h3 {
+  margin-top: 32px;
+  margin-bottom: 8px;
+  font-size: 1.125rem;
+  letter-spacing: -0.02em;
+}
+
+.legal h4 {
+  margin-top: 24px;
+  margin-bottom: 6px;
+  font-size: 1rem;
+}
+
+.legal ul {
+  margin: 12px 0;
+  padding-left: 1.25em;
+}
+
+.legal li + li {
+  margin-top: 6px;
+}
+
+.legal .table-scroll {
+  margin: 16px 0;
+  overflow-x: auto;
+}
+
+.legal table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.legal th,
+.legal td {
+  padding: 10px 12px 10px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.legal th {
+  font-weight: 700;
+}
 
 /* Wider screens */
 
